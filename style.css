@@ -1,4 +1,4 @@
- * {
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -10,8 +10,8 @@ html {
 
 body {
     font-family: "Sarabun", "Tahoma", sans-serif;
-    color: #334155;
-    background-color: #ffffff;
+    color: #e5e5e5;
+    background-color: #111111;
     line-height: 1.7;
 }
 
@@ -27,7 +27,7 @@ body {
 
 /* Hero Banner */
 .hero {
-    background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 55%, #1e40af 100%);
+    background: linear-gradient(135deg, #000000 0%, #450000 55%, #dc2626 100%);
     color: #ffffff;
     text-align: center;
     padding: 56px 20px;
@@ -40,8 +40,8 @@ body {
     width: 48px;
     height: 48px;
     border-radius: 10px;
-    background-color: rgba(255, 255, 255, 0.95);
-    color: #1e3a8a;
+    background-color: #dc2626;
+    color: #ffffff;
     font-weight: 700;
     font-size: 16px;
     margin-bottom: 16px;
@@ -55,7 +55,7 @@ body {
 
 .subtitle {
     font-size: 16px;
-    color: #dbeafe;
+    color: #fecaca;
     margin-bottom: 22px;
 }
 
@@ -63,8 +63,8 @@ body {
     display: inline-block;
     padding: 8px 20px;
     border-radius: 999px;
-    background-color: rgba(255, 255, 255, 0.18);
-    border: 1px solid rgba(255, 255, 255, 0.45);
+    background-color: #dc2626;
+    border: 1px solid #ef4444;
     color: #ffffff;
     text-decoration: none;
     font-size: 14px;
@@ -72,27 +72,28 @@ body {
 }
 
 .btn:hover {
-    background-color: rgba(255, 255, 255, 0.3);
+    background-color: #991b1b;
 }
 
 /* Sections */
 .section {
     padding: 56px 0;
     text-align: center;
+    background-color: #111111;
 }
 
 .section-alt {
-    background-color: #f8fafc;
+    background-color: #1c1c1c;
 }
 
 .section h2 {
     font-size: 22px;
-    color: #1e3a8a;
+    color: #ef4444;
     margin-bottom: 16px;
 }
 
 .section p {
-    color: #64748b;
+    color: #b3b3b3;
     font-size: 15px;
 }
 
@@ -105,11 +106,17 @@ body {
 }
 
 .card {
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
+    background-color: #222222;
+    border: 1px solid #3f3f3f;
     border-radius: 12px;
     padding: 28px 22px;
-    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #dc2626;
 }
 
 .icon {
@@ -119,33 +126,34 @@ body {
 
 .card h3 {
     font-size: 17px;
-    color: #0284c7;
+    color: #ef4444;
     margin-bottom: 8px;
 }
 
 .card p {
     font-size: 14px;
-    color: #64748b;
+    color: #b3b3b3;
 }
 
 /* Footer */
 .footer {
-    background-color: #1e3a8a;
-    color: #e2e8f0;
+    background-color: #000000;
+    color: #d4d4d4;
     text-align: center;
     padding: 28px 20px;
     font-size: 13px;
+    border-top: 3px solid #dc2626;
 }
 
 .footer-title {
     font-weight: 700;
-    color: #ffffff;
+    color: #ef4444;
     margin-bottom: 4px;
 }
 
 .copyright {
     margin-top: 10px;
-    color: #93c5fd;
+    color: #737373;
     font-size: 12px;
 }
 
